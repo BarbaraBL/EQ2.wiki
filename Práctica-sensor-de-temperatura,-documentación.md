@@ -1,0 +1,1 @@
+[Sensor de temperatura documentación](https://drive.google.com/open?id=0B3iXmRozgfr7MkxRdzVXT2hfRjg)
